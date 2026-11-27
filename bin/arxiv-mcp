@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# arxiv-mcp — stdio MCP-сервер поиска статей arXiv.
+# Портативное разрешение симлинков: GNU readlink -f → greadlink -f → ручной цикл.
+if readlink -f "${BASH_SOURCE[0]}" >/dev/null 2>&1; then
+    SELF="$(readlink -f "${BASH_SOURCE[0]}")"
+elif command -v greadlink >/dev/null 2>&1; then
+    SELF="$(greadlink -f "${BASH_SOURCE[0]}")"
+else
+    SELF="${BASH_SOURCE[0]}"
+    while [ -L "$SELF" ]; do
+        TARGET="$(readlink "$SELF")"
+        [[ "$TARGET" = /* ]] || TARGET="$(dirname "$SELF")/$TARGET"
+        SELF="$TARGET"
+    done
+fi
+REPO="$(cd "$(dirname "$SELF")/.." && pwd)"
+
+# Приоритет: venv курса (там mcp + pypdf), затем локальный .venv, затем системный python3.
+for PY in "$REPO/.venv/bin/python" \
+          "/home/yusupov/Agent_shad/AI4Science/.venv/bin/python" \
+          "$(command -v python3)"; do
+    if [ -x "$PY" ]; then break; fi
+done
+
+export PYTHONPATH="$REPO/src${PYTHONPATH:+:$PYTHONPATH}"
+exec "$PY" -m arxiv_mcp.server "$@"

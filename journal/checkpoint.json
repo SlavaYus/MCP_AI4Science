@@ -1,0 +1,12 @@
+{
+  "run_id": "20261127T194556",
+  "completed": [
+    "01_search_cited",
+    "02_search_new",
+    "03_get_paper",
+    "04_citations_cited",
+    "05_references_new",
+    "06_fulltext"
+  ],
+  "started": "2026-11-27T16:45:56+00:00"
+}

@@ -1,0 +1,55 @@
+{"ts": "2026-11-27T16:44:25+00:00", "event": "run_start", "run_id": "20261127T194425", "resume": false, "offline": false, "completed_before": []}
+{"ts": "2026-11-27T16:44:26+00:00", "step": "01_search_cited", "tool": "search_papers", "attempt": 1, "status": "ok", "elapsed_ms": 26, "chars": 1262}
+{"ts": "2026-11-27T16:44:27+00:00", "step": "02_search_new", "tool": "search_papers", "attempt": 1, "status": "ok", "elapsed_ms": 1478, "chars": 1398}
+{"ts": "2026-11-27T16:44:27+00:00", "step": "03_get_paper", "tool": "get_paper", "attempt": 1, "status": "ok", "elapsed_ms": 12, "chars": 1545}
+{"ts": "2026-11-27T16:44:27+00:00", "step": "04_citations_cited", "tool": "get_citations", "attempt": 1, "status": "ok", "elapsed_ms": 9, "chars": 1789}
+{"ts": "2026-11-27T16:44:27+00:00", "step": "05_references_new", "tool": "get_references", "attempt": 1, "status": "ok", "elapsed_ms": 36, "chars": 1568}
+{"ts": "2026-11-27T16:44:27+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 1, "status": "retry", "elapsed_ms": 15, "error": "Error executing tool get_paper_text: 'pages'"}
+{"ts": "2026-11-27T16:44:30+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 2, "status": "retry", "elapsed_ms": 594, "error": "Error executing tool get_paper_text: 'pages'"}
+{"ts": "2026-11-27T16:44:34+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 3, "status": "failed", "elapsed_ms": 592, "error": "Error executing tool get_paper_text: 'pages'"}
+{"ts": "2026-11-27T16:44:34+00:00", "event": "run_end", "run_id": "20261127T194425", "total": 6, "completed": 5, "failed": ["06_fulltext"], "finished": "2026-11-27T16:44:34+00:00"}
+{"ts": "2026-11-27T16:44:43+00:00", "event": "run_start", "run_id": "20261127T194425", "resume": true, "offline": false, "completed_before": ["01_search_cited", "02_search_new", "03_get_paper", "04_citations_cited", "05_references_new"]}
+{"ts": "2026-11-27T16:44:44+00:00", "step": "01_search_cited", "status": "skipped"}
+{"ts": "2026-11-27T16:44:44+00:00", "step": "02_search_new", "status": "skipped"}
+{"ts": "2026-11-27T16:44:44+00:00", "step": "03_get_paper", "status": "skipped"}
+{"ts": "2026-11-27T16:44:44+00:00", "step": "04_citations_cited", "status": "skipped"}
+{"ts": "2026-11-27T16:44:44+00:00", "step": "05_references_new", "status": "skipped"}
+{"ts": "2026-11-27T16:44:44+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 1, "status": "ok", "elapsed_ms": 22, "chars": 1307}
+{"ts": "2026-11-27T16:44:44+00:00", "event": "run_end", "run_id": "20261127T194425", "total": 6, "completed": 6, "failed": [], "finished": "2026-11-27T16:44:44+00:00"}
+{"ts": "2026-11-27T16:44:48+00:00", "event": "run_start", "run_id": "20261127T194448", "resume": false, "offline": false, "completed_before": []}
+{"ts": "2026-11-27T16:44:48+00:00", "step": "01_search_cited", "tool": "search_papers", "attempt": 1, "status": "ok", "elapsed_ms": 17, "chars": 1262}
+{"ts": "2026-11-27T16:44:48+00:00", "step": "02_search_new", "tool": "search_papers", "attempt": 1, "status": "ok", "elapsed_ms": 14, "chars": 1396}
+{"ts": "2026-11-27T16:44:48+00:00", "step": "03_get_paper", "status": "injected_failure"}
+{"ts": "2026-11-27T16:44:49+00:00", "step": "03_get_paper", "tool": "get_paper", "attempt": 1, "status": "ok", "elapsed_ms": 526, "chars": 1545}
+{"ts": "2026-11-27T16:44:49+00:00", "step": "04_citations_cited", "tool": "get_citations", "attempt": 1, "status": "ok", "elapsed_ms": 9, "chars": 1789}
+{"ts": "2026-11-27T16:44:49+00:00", "step": "05_references_new", "tool": "get_references", "attempt": 1, "status": "ok", "elapsed_ms": 36, "chars": 1568}
+{"ts": "2026-11-27T16:44:49+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 1, "status": "ok", "elapsed_ms": 17, "chars": 1307}
+{"ts": "2026-11-27T16:44:49+00:00", "event": "run_end", "run_id": "20261127T194448", "total": 6, "completed": 6, "failed": [], "finished": "2026-11-27T16:44:49+00:00"}
+{"ts": "2026-11-27T16:44:51+00:00", "event": "run_start", "run_id": "20261127T194451", "resume": false, "offline": true, "completed_before": []}
+{"ts": "2026-11-27T16:44:52+00:00", "step": "01_search_cited", "tool": "search_papers", "attempt": 1, "status": "retry", "elapsed_ms": 9, "error": "в ответе нет ожидаемых маркеров: ['самые цитируемые', 'arxiv.org/abs/']"}
+{"ts": "2026-11-27T16:44:54+00:00", "step": "01_search_cited", "tool": "search_papers", "attempt": 2, "status": "retry", "elapsed_ms": 594, "error": "в ответе нет ожидаемых маркеров: ['самые цитируемые', 'arxiv.org/abs/']"}
+{"ts": "2026-11-27T16:44:59+00:00", "step": "01_search_cited", "tool": "search_papers", "attempt": 3, "status": "failed", "elapsed_ms": 581, "error": "в ответе нет ожидаемых маркеров: ['самые цитируемые', 'arxiv.org/abs/']"}
+{"ts": "2026-11-27T16:45:02+00:00", "step": "02_search_new", "tool": "search_papers", "attempt": 1, "status": "retry", "elapsed_ms": 2999, "error": "в ответе нет ожидаемых маркеров: ['самые новые', 'arxiv.org/abs/']"}
+{"ts": "2026-11-27T16:45:04+00:00", "step": "02_search_new", "tool": "search_papers", "attempt": 2, "status": "retry", "elapsed_ms": 584, "error": "в ответе нет ожидаемых маркеров: ['самые новые', 'arxiv.org/abs/']"}
+{"ts": "2026-11-27T16:45:09+00:00", "step": "02_search_new", "tool": "search_papers", "attempt": 3, "status": "failed", "elapsed_ms": 582, "error": "в ответе нет ожидаемых маркеров: ['самые новые', 'arxiv.org/abs/']"}
+{"ts": "2026-11-27T16:45:12+00:00", "step": "03_get_paper", "tool": "get_paper", "attempt": 1, "status": "retry", "elapsed_ms": 3001, "error": "в ответе нет ожидаемых маркеров: ['Абстракт', 'Цитирований']"}
+{"ts": "2026-11-27T16:45:15+00:00", "step": "03_get_paper", "tool": "get_paper", "attempt": 2, "status": "retry", "elapsed_ms": 599, "error": "в ответе нет ожидаемых маркеров: ['Абстракт', 'Цитирований']"}
+{"ts": "2026-11-27T16:45:19+00:00", "step": "03_get_paper", "tool": "get_paper", "attempt": 3, "status": "failed", "elapsed_ms": 590, "error": "в ответе нет ожидаемых маркеров: ['Абстракт', 'Цитирований']"}
+{"ts": "2026-11-27T16:45:22+00:00", "step": "04_citations_cited", "tool": "get_citations", "attempt": 1, "status": "retry", "elapsed_ms": 2996, "error": "в ответе нет ожидаемых маркеров: ['самые цитируемые']"}
+{"ts": "2026-11-27T16:45:25+00:00", "step": "04_citations_cited", "tool": "get_citations", "attempt": 2, "status": "retry", "elapsed_ms": 517, "error": "в ответе нет ожидаемых маркеров: ['самые цитируемые']"}
+{"ts": "2026-11-27T16:45:29+00:00", "step": "04_citations_cited", "tool": "get_citations", "attempt": 3, "status": "failed", "elapsed_ms": 526, "error": "в ответе нет ожидаемых маркеров: ['самые цитируемые']"}
+{"ts": "2026-11-27T16:45:32+00:00", "step": "05_references_new", "tool": "get_references", "attempt": 1, "status": "retry", "elapsed_ms": 2994, "error": "в ответе нет ожидаемых маркеров: ['самые новые']"}
+{"ts": "2026-11-27T16:45:35+00:00", "step": "05_references_new", "tool": "get_references", "attempt": 2, "status": "retry", "elapsed_ms": 502, "error": "в ответе нет ожидаемых маркеров: ['самые новые']"}
+{"ts": "2026-11-27T16:45:39+00:00", "step": "05_references_new", "tool": "get_references", "attempt": 3, "status": "failed", "elapsed_ms": 496, "error": "в ответе нет ожидаемых маркеров: ['самые новые']"}
+{"ts": "2026-11-27T16:45:42+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 1, "status": "retry", "elapsed_ms": 2994, "error": "в ответе нет ожидаемых маркеров: ['```text']"}
+{"ts": "2026-11-27T16:45:45+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 2, "status": "retry", "elapsed_ms": 521, "error": "в ответе нет ожидаемых маркеров: ['```text']"}
+{"ts": "2026-11-27T16:45:49+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 3, "status": "failed", "elapsed_ms": 501, "error": "в ответе нет ожидаемых маркеров: ['```text']"}
+{"ts": "2026-11-27T16:45:49+00:00", "event": "run_end", "run_id": "20261127T194451", "total": 6, "completed": 0, "failed": ["01_search_cited", "02_search_new", "03_get_paper", "04_citations_cited", "05_references_new", "06_fulltext"], "finished": "2026-11-27T16:45:49+00:00"}
+{"ts": "2026-11-27T16:45:56+00:00", "event": "run_start", "run_id": "20261127T194556", "resume": false, "offline": true, "completed_before": []}
+{"ts": "2026-11-27T16:45:56+00:00", "step": "01_search_cited", "tool": "search_papers", "attempt": 1, "status": "ok", "elapsed_ms": 16, "chars": 1262}
+{"ts": "2026-11-27T16:45:56+00:00", "step": "02_search_new", "tool": "search_papers", "attempt": 1, "status": "ok", "elapsed_ms": 14, "chars": 1396}
+{"ts": "2026-11-27T16:45:56+00:00", "step": "03_get_paper", "tool": "get_paper", "attempt": 1, "status": "ok", "elapsed_ms": 8, "chars": 1545}
+{"ts": "2026-11-27T16:45:56+00:00", "step": "04_citations_cited", "tool": "get_citations", "attempt": 1, "status": "ok", "elapsed_ms": 9, "chars": 1789}
+{"ts": "2026-11-27T16:45:56+00:00", "step": "05_references_new", "tool": "get_references", "attempt": 1, "status": "ok", "elapsed_ms": 34, "chars": 1568}
+{"ts": "2026-11-27T16:45:56+00:00", "step": "06_fulltext", "tool": "get_paper_text", "attempt": 1, "status": "ok", "elapsed_ms": 25, "chars": 1307}
+{"ts": "2026-11-27T16:45:56+00:00", "event": "run_end", "run_id": "20261127T194556", "total": 6, "completed": 6, "failed": [], "finished": "2026-11-27T16:45:56+00:00"}

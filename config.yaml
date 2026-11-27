@@ -1,0 +1,23 @@
+# Goose config.yaml — регистрация MCP-сервера arxiv-mcp и лимиты.
+# Размещение: скопировать в конфиг-каталог Goose (см. `goose info`):
+#   ~/.config/goose/config.yaml
+#   или $GOOSE_PATH_ROOT/config/config.yaml
+#
+# Приоритет конфигурации Goose: переменные окружения > config.yaml.
+
+# --- лимиты Goose: 10 000 000 токенов -----------------------------------
+GOOSE_CONTEXT_LIMIT: 10000000
+GOOSE_MAX_TOKENS: 10000000
+
+# --- расширения (MCP-серверы) ------------------------------------------
+extensions:
+  arxiv:
+    enabled: true
+    type: stdio
+    name: arxiv
+    cmd: /home/yusupov/Agent_shad/MCP_AI4Science/bin/arxiv-mcp
+    args: []
+    envs:
+      PYTHONPATH: /home/yusupov/Agent_shad/MCP_AI4Science/src
+    timeout: 180
+    description: "arXiv: поиск статей, абстракты, граф цитирований, полный текст."

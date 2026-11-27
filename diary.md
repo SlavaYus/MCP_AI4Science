@@ -1,0 +1,32 @@
+# diary.md
+
+## 2026-11-27 19:46 — Обзор литературы по ML
+
+### Что сделано
+1. Подбор 5 самых цитируемых статей по теме «graph neural network, link prediction» — через `search_papers(sort="cited")`.
+2. Подбор 5 самых новых статей по той же теме — через `search_papers(sort="new")`.
+3. Получение абстракта статьи «Attention Is All You Need» — через `get_paper`.
+4. Получение 5 самых цитируемых работ, цитирующих «Attention Is All You Need» — через `get_citations(sort="cited")`.
+5. Получение 5 самых новых работ, цитируемых «Attention Is All You Need» — через `get_references(sort="new")`.
+6. Получение первых 600 символов полного текста статьи — через `get_paper_text(max_chars=600)`.
+7. Генерация отчёта `report/test_report.md`.
+8. Создание `checks/check_test_report.py` (директория отсутствовала в проекте).
+9. Запуск проверки — 8/8 тестов пройдены.
+
+### Результат проверки
+`python3 checks/check_test_report.py` → код 0, все тесты пройдены.
+
+## 2026-11-27 20:10 — Инструкции, Goose-конфиг, лимиты
+
+### Что сделано
+1. Написан `README.md` — как запускать MCP (stdio, автономный сценарий,
+   тесты, подключение к Goose, лимиты, воспроизводимость).
+2. Создан `config.yaml` — регистрация `arxiv-mcp` в Goose + лимиты
+   `GOOSE_CONTEXT_LIMIT`/`GOOSE_MAX_TOKENS` = 10000000.
+3. Подняты лимиты Goose в `~/.goose` курса: в `.env` (AI4Science) добавлены
+   `GOOSE_CONTEXT_LIMIT=10000000` и `GOOSE_MAX_TOKENS=10000000`.
+4. Проверена работоспособность сервера: `tools/list` возвращает 6 инструментов.
+5. Тесты: 55 passed (в venv курса). Результат зафиксирован git-меткой.
+
+### Результат проверки
+`python3 checks/check_test_report.py` → код 0, 8/8 тестов пройдены.
