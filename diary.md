@@ -45,3 +45,19 @@
 ### Результат проверки
 `python3 checks/check_test_report.py` → код 0, 8/8 тестов пройдены.
 Тесты: 55 passed.
+## 2026-12-04 14:11 — Примеры LightGCN и TuckER
+
+### Что сделано
+1. Получена статья «LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation» (He et al., 2020, 7075 цитирований) — через `get_paper`.
+2. Получены 5 самых цитируемых работ, цитирующих LightGCN — через `get_citations(sort="cited", limit=5)`.
+3. Получены 5 самых новых работ, цитирующих LightGCN — через `get_citations(sort="new", limit=5)`.
+4. Получены 5 самых цитируемых работ, цитируемых LightGCN — через `get_references(sort="cited", limit=5)`.
+5. Получена статья «TuckER: Tensor Factorization for Knowledge Graph Completion» (Balažević et al., 2019, 1319 цитирований) — через `get_paper`.
+6. Получены 3 самых цитируемых работ, цитирующих TuckER — через `get_citations(sort="cited", limit=3)`.
+7. Получены 3 самых новых работ, цитирующих TuckER — через `get_citations(sort="new", limit=3)`.
+8. Получены 3 самых цитируемых работ, цитируемых TuckER — через `get_references(sort="cited", limit=3)`.
+9. Дополнён отчёт `report/test_report.md` разделами 4 (LightGCN) и 5 (TuckER).
+
+### Результат проверки
+`python3 checks/check_test_report.py` → ожидается код 0.
+
